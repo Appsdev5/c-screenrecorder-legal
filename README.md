@@ -1,6 +1,7 @@
 # c-screenrecorder-legal
 Terms and ConditionsLast Updated: 
 December 8, 2026
+
 Please read these Terms and Conditions 
 ("Terms") carefully before using the 
 c.ScreenRecorder mobile application (the 
